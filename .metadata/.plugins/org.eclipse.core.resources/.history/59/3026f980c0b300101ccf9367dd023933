@@ -1,0 +1,12 @@
+package com.codeWithProject.employee.services;
+
+import java.util.List;
+
+import com.codeWithProject.employee.entities.Employee;
+
+public interface EmployeeService {
+	
+	public Employee postEmployee(Employee employee);
+	public List<Employee> getAllEmployee();
+
+}

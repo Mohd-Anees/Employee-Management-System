@@ -1,0 +1,20 @@
+package com.codeWithProject.employee.services;
+
+import org.springframework.stereotype.Service;
+
+import com.codeWithProject.employee.entities.Employee;
+import com.codeWithProject.employee.repository.EmployeeRepository;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class EmployeeServiceImpl implements EmployeeService{
+    
+	private EmployeeRepository employeeRepository ;
+	@Override
+	public Employee postEmployee(Employee employee) {
+		return employeeRepository.save(employee);
+	}
+
+}

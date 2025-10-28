@@ -1,0 +1,5 @@
+package com.codeWithProject.employee.entities;
+
+public class Employee {
+
+}

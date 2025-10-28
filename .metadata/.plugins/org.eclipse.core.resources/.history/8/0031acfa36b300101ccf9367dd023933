@@ -1,0 +1,9 @@
+package com.codeWithProject.employee.services;
+
+import com.codeWithProject.employee.entities.Employee;
+
+public interface EmployeeService {
+	
+	public Employee postEmployee(Employee employee);
+
+}

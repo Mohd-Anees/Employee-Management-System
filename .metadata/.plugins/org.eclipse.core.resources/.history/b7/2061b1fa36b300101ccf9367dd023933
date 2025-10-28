@@ -1,0 +1,20 @@
+package com.codeWithProject.employee.services;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.codeWithProject.employee.entities.Employee;
+import com.codeWithProject.employee.repository.EmployeeRepository;
+
+
+@Service
+public class EmployeeServiceImpl implements EmployeeService{
+    
+	@Autowired
+	private EmployeeRepository employeeRepository ;
+	@Override
+	public Employee postEmployee(Employee employee) {
+		return employeeRepository.save(employee);
+	}
+
+}

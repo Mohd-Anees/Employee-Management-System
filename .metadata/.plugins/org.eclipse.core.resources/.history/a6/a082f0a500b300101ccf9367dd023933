@@ -1,0 +1,5 @@
+package com.codeWithProject.employee.repository;
+
+public class EmployeeRepository {
+
+}
